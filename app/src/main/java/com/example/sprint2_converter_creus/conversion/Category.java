@@ -93,12 +93,6 @@ public enum Category {
         this.imageResId = imageResId;
         this.units = units;
     }
-    Category(String displayName, List<Unit> units) {
-        this.displayName = displayName;
-        this.units = units;
-        this.imageResId = 0;
-    }
-
 
     public String getDisplayName() { return displayName; }
     public List<Unit> getUnits() { return units; }
